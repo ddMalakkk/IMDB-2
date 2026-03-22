@@ -1,0 +1,4 @@
+LSTM Model Results
+Best Params: {'units': 64, 'learning_rate': 0.0014503321419860112, 'batch_size': 64}
+Test Accuracy: 0.8616
+Test Loss: 0.3079
